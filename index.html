@@ -136,23 +136,7 @@ footer strong{color:var(--purple);font-weight:400}
 </style>
 </head>
 <body>
-<div id="lock">
-  <div class="lock-card">
-    <div class="eyebrow">A little something, made just for you</div>
-    <div class="lock-heart">✧ ♡ ✧</div>
-    <h1>2Y Anniversary</h1>
-    <p class="lock-sub">Some memories deserve their own little moment.<br>This one is waiting for 11 December.</p>
-    <div class="countdown" aria-live="polite">
-      <div class="time"><strong id="days">00</strong><span>DAYS</span></div>
-      <div class="time"><strong id="hours">00</strong><span>HOURS</span></div>
-      <div class="time"><strong id="minutes">00</strong><span>MINUTES</span></div>
-      <div class="time"><strong id="seconds">00</strong><span>SECONDS</span></div>
-    </div>
-    <div class="lock-foot">Unlocks at midnight · Mauritius time (UTC+4)</div>
-  </div>
-</div>
-
-<div id="site" class="hidden">
+<div id="site">
   <nav><div class="brand">2Y <span>♡</span> ANNIVERSARY</div><div class="nav-note">Kurnish & Akritee · 11.12.24</div></nav>
   <button class="music" id="musicBtn" aria-label="Play or pause music" title="Play or pause music">♫</button>
 
@@ -279,32 +263,18 @@ footer strong{color:var(--purple);font-weight:400}
     <div class="proposal">
       <div class="kicker">One last thing, my love</div>
       <h2>May I ask you something?</h2>
-      <p>We cannot change every moment behind us, but we can decide how we care for each other from here. I do not want to ask you to forget the difficult parts. I want to show you, through my actions, that I have learnt from them.</p>
+      <p>You have already said yes, so this is not a real proposal. I simply decided that after two years, you deserve to be asked again in the most unnecessarily dramatic way possible. 😂</p>
       <div class="question">Akritee, will you be my girlfriend again? ♡</div>
       <p>Not because our first beginning meant nothing, but because I want to choose you again, with a little more wisdom, patience and intention.</p>
-      <p style="font-size:12px;color:#aeb8d0">P.S. The No button seems a little shy. 😂</p>
-      <div class="proposal-actions"><button id="yesBtn">Yes, let’s choose us ♡</button><button class="secondary" id="noBtn" aria-label="No">No 🙃</button><button class="secondary" id="thinkBtn">I need a moment</button></div>
+      <p style="font-size:12px;color:#aeb8d0">P.S. You have already accepted. The No button is just here for entertainment, and it has absolutely no intention of cooperating. 😂</p>
+      <div class="proposal-actions"><button id="yesBtn">Obviously yes ♡</button><button class="secondary" id="noBtn" aria-label="No">No 🙃</button></div>
       <div id="yesMessage">Then here's to choosing each other, one day at a time. I love you, Akritee. ♡</div>
-      <div id="thinkMessage" class="hidden" style="margin-top:18px;color:#d6d8e9">Take all the time you need. Your feelings matter, and I want this choice to be yours.</div>
     </div>
   </section>
   <footer>Made with love, for <strong>Akritee</strong> · 11 December 2026<br><span style="font-size:11px">Two years of us. And still, my favourite story.</span></footer>
 </div>
 
 <script>
-const unlockAt = new Date("2026-12-11T00:00:00+04:00").getTime();
-const lockEl = document.getElementById("lock"), siteEl = document.getElementById("site");
-function updateCountdown(){
-  const remaining = unlockAt - Date.now();
-  if(remaining <= 0){ lockEl.classList.add("hidden"); siteEl.classList.remove("hidden"); clearInterval(timer); return; }
-  const d=Math.floor(remaining/86400000),h=Math.floor(remaining%86400000/3600000),m=Math.floor(remaining%3600000/60000),s=Math.floor(remaining%60000/1000);
-  document.getElementById("days").textContent=String(d).padStart(2,"0");
-  document.getElementById("hours").textContent=String(h).padStart(2,"0");
-  document.getElementById("minutes").textContent=String(m).padStart(2,"0");
-  document.getElementById("seconds").textContent=String(s).padStart(2,"0");
-}
-const timer=setInterval(updateCountdown,1000);updateCountdown();
-
 document.getElementById("envelope").addEventListener("click",()=>{
   document.getElementById("loveLetter").classList.add("show");
   document.getElementById("envelope").style.display="none";
@@ -349,13 +319,7 @@ document.getElementById("giftBtn").addEventListener("click",()=>{
 
 document.getElementById("yesBtn").addEventListener("click",()=>{
  document.getElementById("yesMessage").classList.add("show");
- document.getElementById("thinkMessage").classList.add("hidden");
 });
-document.getElementById("thinkBtn").addEventListener("click",()=>{
- document.getElementById("thinkMessage").classList.remove("hidden");
- document.getElementById("yesMessage").classList.remove("show");
-});
-
 
 // Small interactive surprises
 const compliments=[
