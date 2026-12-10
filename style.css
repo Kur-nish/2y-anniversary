@@ -49,3 +49,6 @@ footer{text-align:center;padding:25px;color:#9996b1;font-size:12px}
 #noBtn{max-width:calc(100vw - 24px);white-space:nowrap}
 #noBtn.dodging{position:fixed;z-index:30}
 @media(max-width:520px){.letter-gate{padding:28px 17px}.envelope-wrap{transform:scale(.9);margin-bottom:18px}.proposal .actions{gap:10px}.proposal .actions .btn{padding:12px 18px;font-size:14px}}
+
+.envelope-trigger{display:block;border:0;padding:0;cursor:pointer;background:transparent;appearance:none;-webkit-appearance:none}
+.envelope-trigger:focus-visible{outline:3px solid #bd91c5;outline-offset:7px;border-radius:14px}
