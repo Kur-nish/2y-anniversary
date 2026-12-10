@@ -1,0 +1,1 @@
+Add the six anniversary photos listed in the main README to this folder. The website uses the exact filenames documented there.
