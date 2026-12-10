@@ -27,3 +27,25 @@ footer{text-align:center;padding:25px;color:#9996b1;font-size:12px}
 .proposal{text-align:center;background:linear-gradient(145deg,#ffffffdf,#f8eaf7)}.proposal-question{font:clamp(26px,5vw,42px) 'Playfair Display',serif;font-style:italic;color:#b17eaa;margin:24px 0}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}#noBtn.dodging{position:fixed;z-index:30}
 @media(max-width:760px){.header-inner{align-items:flex-start;flex-direction:column;gap:8px}nav{justify-content:flex-start;flex-wrap:nowrap;max-width:100%;overflow-x:auto;width:100%;padding-bottom:3px}nav a{white-space:nowrap;padding:7px 9px}.grid{grid-template-columns:repeat(2,1fr)}main{padding-top:40px}.gallery{grid-template-columns:repeat(2,1fr);gap:10px}.note-grid{grid-template-columns:1fr}.music-dock{left:12px;right:auto;bottom:12px}.reasons{gap:9px}.reason{padding:16px}}
 @media(max-width:430px){.grid{grid-template-columns:1fr 1fr}.tile{padding:20px 12px}.quiz-options{grid-template-columns:1fr}}
+
+/* Personal letter opening */
+[hidden]{display:none!important}
+.letter-gate{max-width:720px;margin:0 auto 35px;text-align:center;padding:34px 22px 42px;background:#ffffffb8;border:1px solid #fff;border-radius:30px;box-shadow:var(--shadow)}
+.envelope-wrap{width:190px;height:138px;margin:8px auto 28px;perspective:700px}
+.envelope-back{position:relative;width:100%;height:100%;border-radius:12px;background:linear-gradient(145deg,#f8dce9,#e5dafa);box-shadow:0 14px 28px #b99abf42;overflow:hidden}
+.envelope-back:before,.envelope-back:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid;z-index:2}
+.envelope-back:before{left:0;border-width:69px 95px 0;border-color:#f4cddd transparent transparent}
+.envelope-back:after{right:0;border-width:69px 95px 0;border-color:#e9d5f4 transparent transparent}
+.envelope-flap{position:absolute;top:0;left:0;width:0;height:0;border-left:95px solid transparent;border-right:95px solid transparent;border-top:78px solid #e9c4dc;transform-origin:top;z-index:3;filter:drop-shadow(0 3px 2px #b78fa533)}
+.envelope-paper{position:absolute;z-index:1;left:50%;top:18px;transform:translateX(-50%);width:125px;height:95px;border-radius:7px;background:#fffaff;display:grid;place-items:center;color:#c88fb7;font:36px 'Playfair Display',serif;box-shadow:0 3px 10px #9b7eaa24}
+.open-letter-btn{font-size:16px;padding:15px 30px;animation:softPulse 2.2s infinite}
+@keyframes softPulse{50%{box-shadow:0 0 0 9px #edc9df44,0 8px 22px #b9a6d54d}}
+.letter-opening{animation:letterReveal .8s both}
+@keyframes letterReveal{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.letter-close{text-align:center;margin-top:28px}
+.proposal-nudge{display:inline-block;margin:4px auto 18px;padding:10px 16px;border-radius:999px;background:#fceaf2;color:#a8759d;font-size:13px;border:1px solid #f4d8e7}
+.proposal .actions{position:relative;min-height:62px;align-items:center}
+.proposal .actions .btn{font-size:16px;min-height:48px}
+#noBtn{max-width:calc(100vw - 24px);white-space:nowrap}
+#noBtn.dodging{position:fixed;z-index:30}
+@media(max-width:520px){.letter-gate{padding:28px 17px}.envelope-wrap{transform:scale(.9);margin-bottom:18px}.proposal .actions{gap:10px}.proposal .actions .btn{padding:12px 18px;font-size:14px}}
