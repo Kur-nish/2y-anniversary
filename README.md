@@ -2,21 +2,26 @@
 
 A cute, pastel, mobile-first anniversary website for Akritee, celebrating 11 December 2024 to 11 December 2026.
 
-## Design and features
+## Website structure
 
-- Soft pastel blue, green and purple, with pink romantic accents
-- Eleven individual screens instead of one long scrolling page
-- Animated page transitions, floating hearts and flowers, and animated photo frames
-- Previous/next controls, page dots, keyboard navigation and mobile swipe navigation
-- Interactive love letter in an envelope
-- Horizontal relationship timeline
-- Six-photo gallery with no captions
-- Reasons why I love Akritee
-- Four-question relationship quiz
-- Be Intehaan by Atif Aslam and Sunidhi Chauhan, played from the official YouTube video when the visitor taps play
-- Interactive “Open when...” notes and random compliments
-- Shared future bucket list and random date idea
-- Playful “No” button that dodges taps. The proposal is an inside joke, as Akritee has already accepted
+The site is now made of separate webpages, not a slideshow:
+
+- `index.html`: home page and navigation
+- `story.html`: horizontal relationship timeline
+- `letter.html`: anniversary letter
+- `gallery.html`: six-photo gallery with no captions
+- `reasons.html`: reasons why I love Akritee
+- `quiz.html`: four-question relationship quiz
+- `song.html`: Be Intehaan music video
+- `surprises.html`: interactive notes and compliments
+- `future.html`: shared future bucket list and date idea
+- `proposal.html`: playful anniversary re-proposal
+
+Shared styling and floating decorations are in `style.css` and `site.js`.
+
+## Music
+
+The website attempts to autoplay the official Tips Official YouTube video for **Be Intehaan**. Browsers may block autoplay with sound until the visitor interacts with the site. The music control remains available as a fallback. The separate song page also contains the full official video player.
 
 ## Add your photos
 
@@ -29,7 +34,7 @@ Place your images in the `images` folder using these exact filenames:
 - `together-01.jpg`
 - `together-02.jpg`
 
-The gallery displays the photos without captions. Keep the filenames exact, or update the matching image paths in `index.html`.
+The gallery displays photos without captions. Keep the filenames exact, or update the matching image paths in `gallery.html`.
 
 ## Publish with GitHub Pages
 
