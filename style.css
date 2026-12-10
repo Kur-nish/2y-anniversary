@@ -52,3 +52,25 @@ footer{text-align:center;padding:25px;color:#9996b1;font-size:12px}
 
 .envelope-trigger{display:block;border:0;padding:0;cursor:pointer;background:transparent;appearance:none;-webkit-appearance:none}
 .envelope-trigger:focus-visible{outline:3px solid #bd91c5;outline-offset:7px;border-radius:14px}
+
+/* Envelope opening sequence */
+.envelope-back{overflow:visible}
+.envelope-flap{transition:transform .65s ease,filter .65s ease;backface-visibility:hidden}
+.envelope-paper{transition:transform .8s ease,top .8s ease;z-index:1}
+.envelope-front{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(145deg,transparent 49.5%,#f4cddd 50%);clip-path:polygon(0 100%,50% 43%,100% 100%)}
+.letter-gate.opening .envelope-flap{transform:rotateX(180deg);z-index:0}
+.letter-gate.opening .envelope-paper{top:-54px;transform:translateX(-50%) scale(1.08)}
+.letter-gate.opening .envelope-wrap{animation:envelopeLift .95s ease both}
+.letter-gate.opening .letter-gate-copy{opacity:0;transition:opacity .3s}
+@keyframes envelopeLift{45%{transform:translateY(-10px) scale(1.04)}100%{transform:translateY(-5px) scale(1.02)}}
+.envelope-trigger:disabled{cursor:default}
+.proposal-home{margin:56px auto 20px;padding:clamp(30px,6vw,58px) 22px;max-width:850px;text-align:center;border:1px solid #fff;border-radius:32px;background:linear-gradient(135deg,#fffafde8,#f5eafaed 55%,#fcecf3e8);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.proposal-home:before,.proposal-home:after{content:"♡";position:absolute;color:#e9c5dd;font-size:38px;opacity:.65;animation:heartFloat 4s ease-in-out infinite}
+.proposal-home:before{left:8%;top:18%}.proposal-home:after{right:9%;bottom:17%;animation-delay:-2s}
+@keyframes heartFloat{50%{transform:translateY(-12px) rotate(12deg)}}
+.proposal-home-icon{font-size:clamp(76px,13vw,126px);line-height:1.15;filter:drop-shadow(0 8px 10px #cda8c966);animation:ringFloat 3s ease-in-out infinite}
+@keyframes ringFloat{50%{transform:translateY(-9px) rotate(7deg)}}
+.proposal-home h2{font-size:clamp(36px,6vw,58px);margin:8px 0 14px}
+.proposal-home .lead{max-width:570px}
+.proposal-home-btn{font-size:16px;padding:15px 30px;position:relative;z-index:1}
+@media(max-width:520px){.proposal-home{margin:38px auto 15px;padding:34px 17px}.proposal-home:before{left:4%;top:8%}.proposal-home:after{right:4%;bottom:8%}}
