@@ -1,21 +1,22 @@
 # 2Y Anniversary
 
-A romantic, mobile-first anniversary website for Akritee, celebrating 11 December 2024 to 11 December 2026.
+A cute, pastel, mobile-first anniversary website for Akritee, celebrating 11 December 2024 to 11 December 2026.
 
-## Features
+## Design and features
 
-- The full website is accessible immediately, with no countdown or lock screen
-- Welcome screen and anniversary celebration
+- Soft pastel blue, green and purple, with pink romantic accents
+- Eleven individual screens instead of one long scrolling page
+- Animated page transitions, floating hearts and flowers, and animated photo frames
+- Previous/next controls, page dots, keyboard navigation and mobile swipe navigation
 - Interactive love letter in an envelope
-- Relationship timeline and photo gallery
-- Reasons why I love you
+- Horizontal relationship timeline
+- Six-photo gallery with no captions
+- Reasons why I love Akritee
 - Four-question relationship quiz
-- Clickable gift surprise
-- Random compliments and date idea generator
-- Three interactive “Open when...” notes
-- Shared future bucket list
-- Playful “No” button that dodges taps on mobile. The proposal is an inside joke, as Akritee has already accepted
-- Original ambient melody generated in the browser, with play/pause
+- Be Intehaan by Atif Aslam and Sunidhi Chauhan, played from the official YouTube video when the visitor taps play
+- Interactive “Open when...” notes and random compliments
+- Shared future bucket list and random date idea
+- Playful “No” button that dodges taps. The proposal is an inside joke, as Akritee has already accepted
 
 ## Add your photos
 
@@ -28,7 +29,7 @@ Place your images in the `images` folder using these exact filenames:
 - `together-01.jpg`
 - `together-02.jpg`
 
-You can use `.jpg` images. Keep the filenames exact, or update the matching image paths in `index.html`.
+The gallery displays the photos without captions. Keep the filenames exact, or update the matching image paths in `index.html`.
 
 ## Publish with GitHub Pages
 
@@ -39,4 +40,3 @@ You can use `.jpg` images. Keep the filenames exact, or update the matching imag
 5. Wait for GitHub Pages to publish the site. The public URL will appear in the Pages settings
 
 The repository must contain `index.html` at its root.
-
