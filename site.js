@@ -30,15 +30,19 @@ if(songBtn&&songFrame){songBtn.addEventListener('click',()=>{songFrame.src=songU
     </div>`;
   document.body.appendChild(gate);
   const pad=n=>String(n).padStart(2,'0');
+  let timer=null;
+  let unlocked=false;
+  const unlock=()=>{
+    if(unlocked)return;
+    unlocked=true;
+    document.body.classList.add('anniversary-unlocked');
+    gate.classList.add('is-unlocking');
+    window.setTimeout(()=>gate.remove(),950);
+    if(timer!==null)window.clearInterval(timer);
+  };
   const tick=()=>{
     const remaining=unlockAt-Date.now();
-    if(remaining<=0){
-      document.body.classList.add('anniversary-unlocked');
-      gate.classList.add('is-unlocking');
-      window.setTimeout(()=>gate.remove(),950);
-      window.clearInterval(timer);
-      return;
-    }
+    if(remaining<=0){unlock();return;}
     const total=Math.floor(remaining/1000);
     document.getElementById('annDays').textContent=pad(Math.floor(total/86400));
     document.getElementById('annHours').textContent=pad(Math.floor(total%86400/3600));
@@ -46,5 +50,5 @@ if(songBtn&&songFrame){songBtn.addEventListener('click',()=>{songFrame.src=songU
     document.getElementById('annSeconds').textContent=pad(total%60);
   };
   tick();
-  const timer=window.setInterval(tick,250);
+  if(!unlocked)timer=window.setInterval(tick,250);
 })();
